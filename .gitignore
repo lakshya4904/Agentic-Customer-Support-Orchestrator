@@ -1,0 +1,177 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+.virtualenv/
+
+# Environment Variables (IMPORTANT - Contains API Keys!)
+.env
+.env.local
+.env.*.local
+
+# Logs (Contains sensitive user data)
+logs/
+*.log
+*.log.*
+
+# Database Files (Contains user data)
+*.db
+*.sqlite
+*.sqlite3
+data/database/*.db
+data/database/database.db
+
+# ChromaDB Vector Store (Large files)
+database/knowledge_base/
+db/
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.bak
+*.cache
+*.temp
+~$*
+
+# UV Package Manager
+# Uncomment if you want to exclude lock file
+# uv.lock
+
+# Archive (Old code - not needed in repo)
+archive/
+
+# Test Files (Optional - comment out if you want to include tests)
+test_*.py
+*_test.py
+test_*.log
+
+# Jupyter Notebooks (Optional)
+.ipynb_checkpoints/
+*.ipynb
+
+# Coverage Reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# PyCharm
+.idea/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# Local configuration
+local_settings.py
+
+# Backup files
+*.bak
+*.backup
+
+# Compiled files
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Package files
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Documentation builds
+docs/_build/
+site/
+
+# Pytest
+.pytest_cache/
+
+# Gradio temporary files
+gradio_cached_examples/
+flagged/
+
+# Model files (if you download any)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+models/
+
+# Data files (if large)
+*.csv
+*.parquet
+*.feather
+
+# Secrets and credentials
+secrets/
+credentials/
+*.pem
+*.key
+*.cert
+
+# Local scripts
+local_*.py
+scratch_*.py
